@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 const Login = () => import('../views/Login.vue')
-const TeacherDashboard = () => import('../views/TeacherDashboard.vue')
+const TeacherDashboard = () => import('../views/TeacherDashboardNew.vue')
 const StudentDashboard = () => import('../views/StudentDashboard.vue')
 const QRScan = () => import('../views/QRScan.vue')
 const SignupStudent = () => import('../views/SignupStudent.vue')
